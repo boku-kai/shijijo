@@ -1,0 +1,213 @@
+{
+ "id": "w264",
+ "repo": "shijijo",
+ "repository": "https://github.com/boku-kai/shijijo",
+ "title": "史事帖",
+ "writer": "欧陽詢",
+ "script": "行書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1140492",
+   "title": "複製本 (1947 年)",
+   "year": 1947,
+   "source": "https://dl.ndl.go.jp/pid/1140492",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1140492/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1140492/images/023.jpg",
+     "thumb": "ndl/1140492/thumbs/023.jpg",
+     "frame": 23,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000023",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      775,
+      486,
+      632,
+      1960
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/024-1.jpg",
+     "thumb": "ndl/1140492/thumbs/024-1.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000024",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      2196,
+      461,
+      657,
+      1967
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/024-2.jpg",
+     "thumb": "ndl/1140492/thumbs/024-2.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000024",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      521,
+      468,
+      1075,
+      1942
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/025-1.jpg",
+     "thumb": "ndl/1140492/thumbs/025-1.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000025",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      2003,
+      446,
+      992,
+      1939
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/025-2.jpg",
+     "thumb": "ndl/1140492/thumbs/025-2.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000025",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      650,
+      482,
+      889,
+      1928
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/026-1.jpg",
+     "thumb": "ndl/1140492/thumbs/026-1.jpg",
+     "frame": 26,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000026",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      2142,
+      439,
+      800,
+      1939
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/026-2.jpg",
+     "thumb": "ndl/1140492/thumbs/026-2.jpg",
+     "frame": 26,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000026",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      600,
+      475,
+      857,
+      1946
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/027-1.jpg",
+     "thumb": "ndl/1140492/thumbs/027-1.jpg",
+     "frame": 27,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000027",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      2078,
+      471,
+      796,
+      1935
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/027-2.jpg",
+     "thumb": "ndl/1140492/thumbs/027-2.jpg",
+     "frame": 27,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000027",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      682,
+      464,
+      835,
+      1939
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/028-1.jpg",
+     "thumb": "ndl/1140492/thumbs/028-1.jpg",
+     "frame": 28,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000028",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      2142,
+      464,
+      800,
+      1939
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/028-2.jpg",
+     "thumb": "ndl/1140492/thumbs/028-2.jpg",
+     "frame": 28,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000028",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      514,
+      486,
+      1010,
+      1949
+     ]
+    },
+    {
+     "file": "ndl/1140492/images/029.jpg",
+     "thumb": "ndl/1140492/thumbs/029.jpg",
+     "frame": 29,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140492/R0000029",
+     "width": 3570,
+     "height": 2744,
+     "rect": [
+      2031,
+      482,
+      839,
+      1921
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 181,
+  "books": [
+   {
+    "book": "史事帖 (1947 年の複製)",
+    "year": "1947",
+    "source": "https://dl.ndl.go.jp/pid/1140492",
+    "holder": "国立国会図書館",
+    "count": 181,
+    "scripts": {
+     "行書": 181
+    }
+   }
+  ]
+ }
+}
